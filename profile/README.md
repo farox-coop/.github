@@ -32,7 +32,7 @@ Our approach combines:
 ## ⭐ Featured Projects
 
 * [`goal-tracker`](https://github.com/farox-coop/goal-tracker)
-  Collaborative goal management for teams.
+  Collaborative goal management for teams. Not public yet.
 
 * [`missing-captcha`](https://github.com/farox-coop/missing-captcha)
   Turning a common UX pattern into a tool for awareness.
