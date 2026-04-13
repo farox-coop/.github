@@ -1,6 +1,5 @@
-# Farox
+<img width="2250" height="700" alt="LOGO FAROX_Mesa de trabajo 1" src="https://github.com/user-attachments/assets/dd5f7aae-9350-4554-be24-0edc1cf8e3d7" />
 
-<img src="https://farox.coop/logo.png" alt="Farox logo" width="120"/>
 
 **A tech cooperative building human-centered software.**
 
