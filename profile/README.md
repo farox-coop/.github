@@ -1,4 +1,8 @@
-<img width="2250" height="700" alt="LOGO FAROX_Mesa de trabajo 1" src="https://github.com/user-attachments/assets/dd5f7aae-9350-4554-be24-0edc1cf8e3d7" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/dd5f7aae-9350-4554-be24-0edc1cf8e3d7">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/05a92acd-48df-4db8-9b0e-e30c73ca1491">
+  <img alt="FAROX" src="https://github.com/user-attachments/assets/dd5f7aae-9350-4554-be24-0edc1cf8e3d7">
+</picture>
 
 
 **A tech cooperative building human-centered software.**
